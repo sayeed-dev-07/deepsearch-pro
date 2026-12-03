@@ -1,0 +1,76 @@
+use_default_settings: true
+
+general:
+  debug: false
+  instance_name: "DeepSearch Pro SearXNG"
+
+search:
+  safe_search: 0
+  autocomplete: ""
+  default_lang: "en"
+  formats:
+    - html
+    - json
+
+server:
+  secret_key: "n32gOX+f11mCT6FwtdmHFFlZ/IqdQb5Gt7/48BqqVhc="
+  limiter: false
+  image_proxy: true
+  http_protocol_version: "1.1"
+  method: "GET"
+
+outgoing:
+  request_timeout: 8.0
+  max_request_timeout: 15.0
+  pool_connections: 100
+  pool_maxsize: 20
+  enable_http2: true
+
+engines:
+  - name: google
+    disabled: false
+    timeout: 8.0
+    weight: 1.5
+  - name: bing
+    disabled: false
+    timeout: 8.0
+    weight: 1.4
+  - name: brave
+    disabled: false
+    timeout: 8.0
+    weight: 1.3
+  - name: duckduckgo
+    disabled: false
+    timeout: 8.0
+    weight: 1.2
+  - name: qwant
+    disabled: false
+    timeout: 8.0
+  - name: startpage
+    disabled: false
+    timeout: 8.0
+  - name: mojeek
+    disabled: false
+    timeout: 8.0
+  - name: yandex
+    disabled: false
+    timeout: 10.0
+  - name: bing videos
+    disabled: false
+    timeout: 8.0
+    weight: 1.6
+  - name: google videos
+    disabled: false
+    timeout: 8.0
+    weight: 1.5
+  - name: brave.videos
+    disabled: false
+    timeout: 8.0
+    weight: 1.4
+  - name: dailymotion
+    disabled: false
+    timeout: 8.0
+  - name: peertube
+    disabled: true
+  - name: sepiasearch
+    disabled: true
